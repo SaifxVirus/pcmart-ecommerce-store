@@ -31,16 +31,21 @@ PCMart is a full-stack e-commerce application built with React, TypeScript, Vite
 - Separate backend and frontend containers
 
 ## Quick Start (Docker)
-1. Open a terminal and run:
+
+1.  Open a terminal and run:
+    Remove-Item -Force -Recurse 'backend\secure_accounts.json'
+    New-Item -Path 'backend\secure_accounts.json' -ItemType File -Value '{}' -Force
+
+2. Open a terminal and run:
    ```bash
-   cd "c:\Users\Saif El-Din\Desktop\Lvl 5 web project"
+   cd "Your File Location"
    docker compose -f infra/docker-compose.yml up -d --build
    ```
-2. Open the frontend in your browser:
+3. Open the frontend in your browser:
    - `http://localhost:5173`
-3. Backend API base URL:
+4. Backend API base URL:
    - `http://localhost:5000`
-4. MailHog local inbox:
+5. MailHog local inbox:
    - `http://localhost:8025`
 
 > Note: This app does not expose a `/health` endpoint by default. Use `http://localhost:5000/api` to verify the backend.

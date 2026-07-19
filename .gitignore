@@ -8,9 +8,6 @@ frontend/.vite/
 frontend/coverage/
 backend/dist/
 
-# Environment files
-.env
-.env.*
 
 # Logs
 npm-debug.log*
