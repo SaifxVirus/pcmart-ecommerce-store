@@ -1,0 +1,66 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: pcmart-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  postgres:
+    image: postgres:16
+    container_name: pcmart-postgres
+    restart: unless-stopped
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_DB=pcmart
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  mailhog:
+    image: mailhog/mailhog:v1.0.1
+    container_name: pcmart-mailhog
+    restart: unless-stopped
+    ports:
+      - "1025:1025"
+      - "8025:8025"
+
+  backend:
+    build: ../backend
+    container_name: pcmart-backend
+    restart: unless-stopped
+    env_file:
+      - ../.env
+    environment:
+      - MONGODB_URI=mongodb://mongo:27017/pcmart
+      - DATABASE_URL=postgresql://postgres:postgres@postgres:5432/pcmart?schema=public
+      - PORT=5000
+    ports:
+      - "5000:5000"
+    depends_on:
+      - mongo
+      - postgres
+      - mailhog
+    volumes:
+      - ../backend/secure_accounts.json:/app/secure_accounts.json
+      - ../backend/products.json:/app/products.json
+      - ../backend/uploads:/app/uploads
+
+  frontend:
+    build: ../frontend
+    container_name: pcmart-frontend
+    restart: unless-stopped
+    env_file:
+      - ../frontend/.env
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+
+volumes:
+  mongo_data:
+  postgres_data:

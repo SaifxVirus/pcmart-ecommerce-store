@@ -1,0 +1,88 @@
+[
+  {
+    "_id": "6a5287074d0f5697be4d84fa",
+    "name": "Wireless Headphones",
+    "__v": 0,
+    "category": "audio",
+    "createdAt": "2026-07-11T18:10:15.734Z",
+    "createdBy": "6a528707f2f72bd1571b8770",
+    "description": "Comfort fit, rich bass, and clear calls.",
+    "imageUrl": "",
+    "price": 79.99,
+    "stock": 25,
+    "updatedAt": "2026-07-19T10:04:03.553Z",
+    "images": [
+      "/uploads/1784452892763-71s-PzleLNL._AC_SX522_.jpg.jpg",
+      "/uploads/1784452892764-71BGnIKFnWL._AC_SY300_SX300_QL70_ML2_.jpg.jpg"
+    ]
+  },
+  {
+    "_id": "6a5287074d0f5697be4d84fe",
+    "name": "Mechanical Keyboard",
+    "__v": 0,
+    "category": "keyboards",
+    "createdAt": "2026-07-11T18:10:15.741Z",
+    "createdBy": "6a528707f2f72bd1571b8770",
+    "description": "Tactile switches with programmable keys.",
+    "imageUrl": "",
+    "price": 109.5,
+    "stock": 12,
+    "updatedAt": "2026-07-19T10:04:03.566Z",
+    "images": [
+      "/uploads/1784452900256-61OV_8N0qpL._AC_SL1500_.jpg.jpg",
+      "/uploads/1784452900257-61hTb7ILfLL._AC_SX522_.jpg.jpg"
+    ]
+  },
+  {
+    "_id": "6a5287074d0f5697be4d8500",
+    "name": "USB-C Charging Cable (2m)",
+    "__v": 0,
+    "category": "other",
+    "createdAt": "2026-07-11T18:10:15.743Z",
+    "createdBy": "6a528707f2f72bd1571b8770",
+    "description": "Braided cable with fast charging support.",
+    "imageUrl": "",
+    "price": 14.99,
+    "stock": 60,
+    "updatedAt": "2026-07-19T10:04:03.569Z",
+    "images": [
+      "/uploads/1784451732229-51DBMqC3AEL._SX522_.jpg.jpg",
+      "/uploads/1784451732229-419ppdRf5IL._SX522_.jpg.jpg"
+    ]
+  },
+  {
+    "_id": "6a5287074d0f5697be4d8502",
+    "name": "Wireless Mouse",
+    "__v": 0,
+    "category": "mice",
+    "createdAt": "2026-07-11T18:10:15.744Z",
+    "createdBy": "6a528707f2f72bd1571b8770",
+    "description": "Ergonomic design with precise tracking.",
+    "imageUrl": "",
+    "price": 24.5,
+    "stock": 40,
+    "updatedAt": "2026-07-19T10:07:43.625Z",
+    "images": [
+      "/uploads/1784448893953-61KB0NpkBlL._AC_SX522_.jpg.jpg",
+      "/uploads/1784448893954-61_XDwGihhL._AC_SX522_.jpg.jpg",
+      "/uploads/1784448893955-51KWBxkXqAL._AC_SY879_.jpg.jpg"
+    ]
+  },
+  {
+    "_id": "6a5c9a6a89d90f28affc071b",
+    "name": "Smart Watch",
+    "__v": 0,
+    "category": "wearables",
+    "createdAt": "2026-07-19T09:35:38.141Z",
+    "createdBy": "6a528707f2f72bd1571b8770",
+    "description": "Track your workouts and stay connected.",
+    "imageUrl": "",
+    "images": [
+      "/uploads/1784453813393-61dK8ZWawjL._AC_SY679_.jpg.jpg",
+      "/uploads/1784453813393-61Yj9K3WJrL._AC_SY300_SX300_QL70_ML2_.jpg.jpg"
+    ],
+    "price": 149,
+    "stock": 18,
+    "updatedAt": "2026-07-19T10:04:03.562Z"
+  }
+]
